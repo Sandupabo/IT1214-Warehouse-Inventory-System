@@ -12,3 +12,17 @@ This system allows warehouse managers to track items, update stock levels, and s
 4. Run the main program: `java Warehouse`
 
 ## Sample Output
+--- Warehouse Inventory System ---
+
+Add Item
+Remove Item
+Update Stock
+Search Item
+View All
+Exit
+Choice: 1
+Enter ID: W001
+Enter Name: Widget
+Enter Qty: 50
+Enter Price: 19.99
+Item added successfully.
