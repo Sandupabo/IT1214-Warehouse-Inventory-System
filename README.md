@@ -7,7 +7,7 @@ This system allows warehouse managers to track items, update stock levels, and s
 
 ## How to Run
 1. Ensure you have Java JDK installed.
-2. Clone the repository: `git clone <your link>`
+2. Clone the repository: `git clone <https://github.com/Sandupabo/IT1214-Warehouse-Inventory-System.git>`
 3. Compile the files: `javac *.java`
 4. Run the main program: `java Warehouse`
 
