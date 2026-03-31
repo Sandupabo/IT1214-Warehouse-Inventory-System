@@ -1,0 +1,14 @@
+# IT1214 - Warehouse Inventory System
+
+A Java-based console application to manage warehouse stock using the Java Collections Framework.
+
+## Project Description
+This system allows warehouse managers to track items, update stock levels, and search for products efficiently. It demonstrates OOP principles like encapsulation and utilizes `HashMap` for fast data retrieval.
+
+## How to Run
+1. Ensure you have Java JDK installed.
+2. Clone the repository: `git clone <your-link>`
+3. Compile the files: `javac *.java`
+4. Run the main program: `java Warehouse`
+
+## Sample Output
